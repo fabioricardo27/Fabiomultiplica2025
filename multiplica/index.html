@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Média</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Bem-vindo(a),</h1>
+    <nav class="links">
+      <a href="#listas">Listas</a>
+      <span>|</span>
+      <a href="#imagem">Imagem</a>
+      <span>|</span>
+      <a href="#formulario">Formulário</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="listas" class="bloco">
+      <h2>Listas</h2>
+      <ul>
+        <li>Pão</li>
+        <li>Queijo</li>
+        <li>Café</li>
+      </ul>
+      <ol>
+        <li>Acordar</li>
+        <li>Tomar café</li>
+        <li>Estudar HTML</li>
+      </ol>
+    </section>
+
+    <section id="imagem" class="bloco">
+      <h2>Imagem</h2>
+      <figure style="margin:0">
+        <img src="img/logo.png" alt="Programa Multiplica" class="imagem" />
+        <figcaption style="margin-top:.5rem; color:#64748b; font-size:0.9rem;">
+          Logo ilustrativo (troque pelo seu arquivo)
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="formulario" class="bloco">
+      <h2>Calculadora de Média</h2>
+      <form id="form-media" autocomplete="off">
+        <label for="nota1">Nota 1:</label>
+        <input id="nota1" name="nota1" type="number" step="0.01" placeholder="Ex.: 8" required />
+
+        <label for="nota2">Nota 2:</label>
+        <input id="nota2" name="nota2" type="number" step="0.01" placeholder="Ex.: 9" required />
+
+        <button type="submit">Calcular</button>
+      </form>
+
+      <div id="resultado" class="resultado" aria-live="polite">
+        Resultado: —
+      </div>
+    </section>
+  </main>
+
+  <footer class="container rodape">
+    Feito em <strong>HTML + JavaScript</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
